@@ -1,2 +1,7 @@
-# SQL_project-Hospital-Admin-System
-This is a simple hospital login system built using Python. It provides a login module and a patient data management module.
+To run this project, please make sure you have installed flask and psycopg2 in your environment
+- python -m pip install flask
+- python -m pip install psycopg2
+
+Once flask and psycopg2 installed, just directly run main.py and then open the url (from terminal) with any browser.
+
+Have fun!
